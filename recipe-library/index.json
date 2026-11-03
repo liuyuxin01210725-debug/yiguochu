@@ -4,14 +4,14 @@
   "branch_note": "独立于 plan-meal / 旧 matcher；手机入口是整库浏览，本周待试见 weekly_pins",
   "weekly_pins": [
     {
+      "id": "qingcai-doufu-tangpaofan",
+      "label": "常吃",
+      "why": "隔夜饭+煮一锅青菜豆腐汤，早晨十分钟能上桌。"
+    },
+    {
       "id": "baicai-doufu-menfan",
       "label": "本周待试",
       "why": "中途不开盖，熟后翻拌。"
-    },
-    {
-      "id": "roumi-qingcai-fan",
-      "label": "本周待试",
-      "why": "肉糜先炒至变色，再铺在饭上。"
     }
   ],
   "cards": [

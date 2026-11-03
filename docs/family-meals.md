@@ -10,10 +10,12 @@
 
 手机主界面是 `recipe-library` 整库浏览（`browse.html`）。仓库根目录 `./start.command` 只开这个页面（局域网 `0.0.0.0:8081`），不再默认进入 rice-meal / plan-meal。
 
-本周待试仍是下面两道，浏览页置顶并标「本周待试」（`index.json` 的 `weekly_pins`）。轮换规则见 `docs/pin-rotation.md`，本周不自动换菜：
+早晨置顶两道（`index.json` 的 `weekly_pins`；轮换规则见 `docs/pin-rotation.md`，本周不自动换菜）：
 
-1. 白菜豆腐焖饭（`baicai-doufu-menfan`）
-2. 肉糜青菜饭（`roumi-qingcai-fan`）
+1. **常吃** · 青菜豆腐汤泡饭（`qingcai-doufu-tangpaofan`）— 家庭真实常吃形态；步骤为口述整理，**未称克实测**，不得写成厨房已验证
+2. **本周待试** · 白菜豆腐焖饭（`baicai-doufu-menfan`）— `preview_ready`，待实做反馈
+
+肉糜青菜饭（`roumi-qingcai-fan`）仍在库里可搜，已撤出置顶。
 
 库里其余卡可搜可翻。`preview_ready` 仍不等于家里已验证。
 
