@@ -216,6 +216,17 @@
     .log-label { margin: 0 0 2px; color: var(--ink-2); font-size: 13px; font-weight: 650; letter-spacing: 0.12em; }
     .log ul { list-style: none; margin: 0; padding: 0; }
     .log li { padding: 9px 0; font-size: 15px; line-height: 1.4; }
+    .similar { margin-top: 20px; }
+    .similar .kicker { margin: 0 0 4px; }
+    .similar-list { display: grid; }
+    .similar-row {
+      display: flex; align-items: center; width: 100%; min-height: 44px;
+      padding: 10px 2px; border: 0; border-radius: 0; background: transparent;
+      text-align: left; font-size: 16px; line-height: 1.4; font-weight: 600;
+      color: var(--ink); box-shadow: inset 0 -1px 0 var(--line);
+    }
+    .similar-row:last-child { box-shadow: none; }
+    .similar-row:active { opacity: 0.64; }
     .actions {
       position: fixed; left: 0; right: 0; bottom: 0; z-index: 6;
       display: flex; gap: 10px;
@@ -291,6 +302,28 @@
     let othersOpen = false;
     let restoreY = 0;
     let openToken = 0;
+    let neighborMapPromise = null;
+
+    function loadNeighbors() {
+      if (!neighborMapPromise) {
+        neighborMapPromise = fetch("./eg2/top3-neighbors.json")
+          .then((res) => {
+            if (!res.ok) throw new Error("fail");
+            return res.json();
+          })
+          .then((data) => {
+            const map = new Map();
+            for (const item of data.items || []) {
+              if (item && item.id && Array.isArray(item.top3)) {
+                map.set(item.id, item.top3);
+              }
+            }
+            return map;
+          })
+          .catch(() => null);
+      }
+      return neighborMapPromise;
+    }
 
     const $browse = document.getElementById("browse");
     const $detail = document.getElementById("detail");
@@ -516,6 +549,10 @@
         $filters.appendChild(b);
       });
     }
+    // 下一刀搜索旁路（EmbeddingGemma 2）规则（本刀不实现 live 搜索）：
+    // - 字面结果少于 5 张时，在下方补最多 3 张「意思相近」，去掉上半区已有 id，不显示分数。
+    // - 短词（≤3 字）若字面已有命中，去重后向量补出的结果容易偏（例：「白菜」补出中式白粥、德式猪油卷心菜饭），
+    //   因此短词只在字面 0 命中时补，或要求补出的卡含该食材/同义词。
     function renderList() {
       $err.hidden = true;
       const byId = new Map(cards.map((c) => [c.id, c]));
@@ -615,6 +652,7 @@
             </div>
             <div id="dish-log"></div>
           </div>
+          <div id="similar-box" class="similar" hidden></div>
         </div>
         <div class="actions">
           <button type="button" class="btn-eat" data-result="吃光">吃光</button>
@@ -715,6 +753,32 @@
           paintWho();
           paintDishLog();
           renderList();
+        });
+      });
+      const detailToken = openToken;
+      loadNeighbors().then((map) => {
+        if (detailToken !== openToken || !map) return;
+        const box = document.getElementById("similar-box");
+        if (!box) return;
+        const byId = new Map(cards.map((c) => [c.id, c]));
+        const raw = map.get(card.id) || [];
+        const picked = [];
+        const seen = new Set([card.id]);
+        for (const n of raw) {
+          if (!n || !n.id || seen.has(n.id)) continue;
+          const libCard = byId.get(n.id);
+          if (!libCard) continue;
+          seen.add(n.id);
+          picked.push({ id: n.id, name: libCard.name || n.name || n.id });
+          if (picked.length >= 3) break;
+        }
+        if (!picked.length) return;
+        box.innerHTML = `<h3 class="kicker">相近待试</h3><div class="similar-list">${picked
+          .map((item) => `<button type="button" class="similar-row" data-sim-id="${escapeHtml(item.id)}">${escapeHtml(item.name)}</button>`)
+          .join("")}</div>`;
+        box.hidden = false;
+        box.querySelectorAll("[data-sim-id]").forEach((btn) => {
+          btn.addEventListener("click", () => openCard(btn.dataset.simId, true));
         });
       });
     }

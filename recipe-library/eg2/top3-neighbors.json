@@ -1,0 +1,2404 @@
+{
+ "space": "sts",
+ "note": "每张卡在库内（含 3 张抖音草稿）最像的 3 张；cos 只用于排序，不设阈值，不自动判重/合并",
+ "items": [
+  {
+   "id": "afuhan-putaogan-shouzhafan",
+   "name": "阿富汗葡萄干手抓饭",
+   "src": "library",
+   "top3": [
+    {
+     "id": "wuzibieke-shouzhafan",
+     "name": "乌兹别克手抓饭",
+     "cos": 0.9528
+    },
+    {
+     "id": "asaibaijiang-shouzhafan",
+     "name": "阿塞拜疆手抓饭（Shah Plov 简化）",
+     "cos": 0.9523
+    },
+    {
+     "id": "alabo-xiangliao-shouzhafan",
+     "name": "阿拉伯香料手抓饭（Kabsa）",
+     "cos": 0.9321
+    }
+   ]
+  },
+  {
+   "id": "aierlan-yangrou-dun",
+   "name": "爱尔兰羊肉炖锅",
+   "src": "library",
+   "top3": [
+    {
+     "id": "xiongyali-dunrou",
+     "name": "匈牙利炖牛肉（配饭/面）",
+     "cos": 0.9186
+    },
+    {
+     "id": "yangpai-tudou-kaofan",
+     "name": "羊排土豆藏红花烤饭",
+     "cos": 0.9051
+    },
+    {
+     "id": "galidou-tudou-niurou",
+     "name": "咖喱土豆牛肉一锅",
+     "cos": 0.888
+    }
+   ]
+  },
+  {
+   "id": "aiji-fanqie-yufan",
+   "name": "埃及番茄鱼焖饭（Sayadeya）",
+   "src": "library",
+   "top3": [
+    {
+     "id": "yoruba-zongyou-mifan",
+     "name": "约鲁巴棕榈油米饭（Iresi Eyin）",
+     "cos": 0.9193
+    },
+    {
+     "id": "zhade-xiangliao-fanqiefan",
+     "name": "乍得香料番茄饭（Diri Na Njar）",
+     "cos": 0.9188
+    },
+    {
+     "id": "jollof-tchari-wikibooks",
+     "name": "西非 Jollof 番茄焖饭（Tchari）",
+     "cos": 0.9153
+    }
+   ]
+  },
+  {
+   "id": "aiji-mifan-biandou-yiguo",
+   "name": "埃及米饭扁豆一锅（Koshari 简化）",
+   "src": "library",
+   "top3": [
+    {
+     "id": "biandou-fan-yiguo",
+     "name": "扁豆饭一锅（Dal Bhat 简化）",
+     "cos": 0.937
+    },
+    {
+     "id": "hongdou-mifan",
+     "name": "红豆米饭（Gallo Pinto）",
+     "cos": 0.9281
+    },
+    {
+     "id": "zhongdong-biandou-fan",
+     "name": "中东扁豆饭（Mejadra）",
+     "cos": 0.9235
+    }
+   ]
+  },
+  {
+   "id": "alabo-xiangliao-shouzhafan",
+   "name": "阿拉伯香料手抓饭（Kabsa）",
+   "src": "library",
+   "top3": [
+    {
+     "id": "haiwan-xiangliao-menfan",
+     "name": "海湾香料焖饭（Machboos）",
+     "cos": 0.9389
+    },
+    {
+     "id": "jirou-xiangfan-jiacchang",
+     "name": "鸡肉香饭（家常 Biryani 简化）",
+     "cos": 0.9347
+    },
+    {
+     "id": "afuhan-putaogan-shouzhafan",
+     "name": "阿富汗葡萄干手抓饭",
+     "cos": 0.9321
+    }
+   ]
+  },
+  {
+   "id": "alikante-yufan",
+   "name": "阿利坎特鱼菜饭",
+   "src": "library",
+   "top3": [
+    {
+     "id": "saineijiaer-yucaifan",
+     "name": "塞内加尔鱼菜饭（Boule-Di）",
+     "cos": 0.9148
+    },
+    {
+     "id": "walunxiya-moyu-caifan",
+     "name": "瓦伦西亚墨鱼汁菜饭",
+     "cos": 0.9139
+    },
+    {
+     "id": "aiji-mifan-biandou-yiguo",
+     "name": "埃及米饭扁豆一锅（Koshari 简化）",
+     "cos": 0.8998
+    }
+   ]
+  },
+  {
+   "id": "asaibaijiang-shouzhafan",
+   "name": "阿塞拜疆手抓饭（Shah Plov 简化）",
+   "src": "library",
+   "top3": [
+    {
+     "id": "afuhan-putaogan-shouzhafan",
+     "name": "阿富汗葡萄干手抓饭",
+     "cos": 0.9523
+    },
+    {
+     "id": "wuzibieke-shouzhafan",
+     "name": "乌兹别克手抓饭",
+     "cos": 0.938
+    },
+    {
+     "id": "alabo-xiangliao-shouzhafan",
+     "name": "阿拉伯香料手抓饭（Kabsa）",
+     "cos": 0.9296
+    }
+   ]
+  },
+  {
+   "id": "baicai-doufu-menfan",
+   "name": "白菜豆腐焖饭",
+   "src": "library",
+   "top3": [
+    {
+     "id": "yinian-doufu-menfan",
+     "name": "香菇豆腐焖饭",
+     "cos": 0.9403
+    },
+    {
+     "id": "qingcai-doufu-tangpaofan",
+     "name": "青菜豆腐汤泡饭",
+     "cos": 0.9202
+    },
+    {
+     "id": "paigu-yumi-menfan",
+     "name": "排骨玉米焖饭",
+     "cos": 0.9051
+    }
+   ]
+  },
+  {
+   "id": "baxi-heidou-dun",
+   "name": "巴西黑豆炖肉（配饭）",
+   "src": "library",
+   "top3": [
+    {
+     "id": "feilvbin-cu-jiangyou-menji",
+     "name": "菲律宾醋酱油焖鸡（Adobo）配饭",
+     "cos": 0.9157
+    },
+    {
+     "id": "luroufan",
+     "name": "台式卤肉饭（一锅浇饭）",
+     "cos": 0.9145
+    },
+    {
+     "id": "peigen-heiyandou-menfan",
+     "name": "培根黑眼豆焖饭（Hoppin John）",
+     "cos": 0.9059
+    }
+   ]
+  },
+  {
+   "id": "benachin-wikibooks",
+   "name": "冈比亚一锅肉菜饭（Benachin）",
+   "src": "library",
+   "top3": [
+    {
+     "id": "nigerian-jollof-wikibooks",
+     "name": "尼日利亚 Jollof 焖饭",
+     "cos": 0.9378
+    },
+    {
+     "id": "jollof-tchari-wikibooks",
+     "name": "西非 Jollof 番茄焖饭（Tchari）",
+     "cos": 0.9317
+    },
+    {
+     "id": "zanbiya-dou-menfan",
+     "name": "赞比亚番茄豆焖饭",
+     "cos": 0.9283
+    }
+   ]
+  },
+  {
+   "id": "biandou-fan-yiguo",
+   "name": "扁豆饭一锅（Dal Bhat 简化）",
+   "src": "library",
+   "top3": [
+    {
+     "id": "aiji-mifan-biandou-yiguo",
+     "name": "埃及米饭扁豆一锅（Koshari 简化）",
+     "cos": 0.937
+    },
+    {
+     "id": "mengjiala-xiangchao-zafan",
+     "name": "孟加拉香炒杂粮饭（Khichuri）",
+     "cos": 0.9241
+    },
+    {
+     "id": "hongdou-mifan",
+     "name": "红豆米饭（Gallo Pinto）",
+     "cos": 0.9214
+    }
+   ]
+  },
+  {
+   "id": "boduolige-gezi-doufan",
+   "name": "波多黎各鸽子豆饭（Arroz con Gandules）",
+   "src": "library",
+   "top3": [
+    {
+     "id": "hongdou-mifan",
+     "name": "红豆米饭（Gallo Pinto）",
+     "cos": 0.9227
+    },
+    {
+     "id": "xibanya-paella-jianhua",
+     "name": "西班牙肉菜饭（Paella 家常）",
+     "cos": 0.9122
+    },
+    {
+     "id": "aiji-mifan-biandou-yiguo",
+     "name": "埃及米饭扁豆一锅（Koshari 简化）",
+     "cos": 0.9028
+    }
+   ]
+  },
+  {
+   "id": "boduolige-jirou-tangfan",
+   "name": "波多黎各鸡肉汤泡饭（Asopao）",
+   "src": "library",
+   "top3": [
+    {
+     "id": "jirou-tudou-mifan-tang",
+     "name": "鸡肉土豆汤泡饭",
+     "cos": 0.9319
+    },
+    {
+     "id": "guba-jifan-caifan",
+     "name": "古巴鸡肉菜饭",
+     "cos": 0.9182
+    },
+    {
+     "id": "gelunbiya-zaza-tangfan",
+     "name": "哥伦比亚杂菜炖汤配饭",
+     "cos": 0.9172
+    }
+   ]
+  },
+  {
+   "id": "demoxi-xiangchang-menfan",
+   "name": "德州墨式香肠焖饭",
+   "src": "library",
+   "top3": [
+    {
+     "id": "xiangchang-tudou-menfan",
+     "name": "香肠土豆焖饭",
+     "cos": 0.9193
+    },
+    {
+     "id": "yishi-xiangchang-baicai-fan",
+     "name": "意式香肠卷心菜饭",
+     "cos": 0.9155
+    },
+    {
+     "id": "yishi-mifan-pilaf-wikibooks",
+     "name": "意式香草红酒饭（Italian Rice Pilaf）",
+     "cos": 0.9119
+    }
+   ]
+  },
+  {
+   "id": "deshi-zhuyou-baicaifan",
+   "name": "德式猪油卷心菜饭",
+   "src": "library",
+   "top3": [
+    {
+     "id": "yishi-xiangchang-baicai-fan",
+     "name": "意式香肠卷心菜饭",
+     "cos": 0.9314
+    },
+    {
+     "id": "roumi-qingcai-fan",
+     "name": "肉糜青菜饭",
+     "cos": 0.9
+    },
+    {
+     "id": "luroufan",
+     "name": "台式卤肉饭（一锅浇饭）",
+     "cos": 0.8871
+    }
+   ]
+  },
+  {
+   "id": "dongfei-niurou-zhuafan",
+   "name": "东非牛肉抓饭",
+   "src": "library",
+   "top3": [
+    {
+     "id": "roumo-yingzui-dou-zhuafan",
+     "name": "肉末鹰嘴豆抓饭",
+     "cos": 0.9179
+    },
+    {
+     "id": "niurou-mifan-tang",
+     "name": "牛肉米汤",
+     "cos": 0.9136
+    },
+    {
+     "id": "tuerqi-jirou-fanqie-zhuafan",
+     "name": "土耳其番茄鸡肉抓饭",
+     "cos": 0.9086
+    }
+   ]
+  },
+  {
+   "id": "fanqie-jidan-gaifan",
+   "name": "番茄鸡蛋盖饭",
+   "src": "library",
+   "top3": [
+    {
+     "id": "fanqie-zhi-zhuafan",
+     "name": "番茄汁抓饭",
+     "cos": 0.9286
+    },
+    {
+     "id": "zanbiya-dou-menfan",
+     "name": "赞比亚番茄豆焖饭",
+     "cos": 0.9157
+    },
+    {
+     "id": "aiji-mifan-biandou-yiguo",
+     "name": "埃及米饭扁豆一锅（Koshari 简化）",
+     "cos": 0.9064
+    }
+   ]
+  },
+  {
+   "id": "fanqie-niunan-menfan",
+   "name": "番茄牛腩焖饭",
+   "src": "library",
+   "top3": [
+    {
+     "id": "nigerian-jollof-wikibooks",
+     "name": "尼日利亚 Jollof 焖饭",
+     "cos": 0.9315
+    },
+    {
+     "id": "fanqie-zhi-zhuafan",
+     "name": "番茄汁抓饭",
+     "cos": 0.9194
+    },
+    {
+     "id": "paigu-yumi-menfan",
+     "name": "排骨玉米焖饭",
+     "cos": 0.9102
+    }
+   ]
+  },
+  {
+   "id": "fanqie-zhi-zhuafan",
+   "name": "番茄汁抓饭",
+   "src": "library",
+   "top3": [
+    {
+     "id": "fanqie-jidan-gaifan",
+     "name": "番茄鸡蛋盖饭",
+     "cos": 0.9286
+    },
+    {
+     "id": "zanbiya-dou-menfan",
+     "name": "赞比亚番茄豆焖饭",
+     "cos": 0.9273
+    },
+    {
+     "id": "tuerqi-jirou-fanqie-zhuafan",
+     "name": "土耳其番茄鸡肉抓饭",
+     "cos": 0.927
+    }
+   ]
+  },
+  {
+   "id": "fanzhuan-gaifan",
+   "name": "翻转盖饭（Maqluba 家常）",
+   "src": "library",
+   "top3": [
+    {
+     "id": "kediwowa-menji-fan",
+     "name": "科特迪瓦密封焖鸡配饭",
+     "cos": 0.9217
+    },
+    {
+     "id": "hainan-jifan-jiacchang",
+     "name": "海南鸡饭（家常一锅简化）",
+     "cos": 0.9154
+    },
+    {
+     "id": "alabo-xiangliao-shouzhafan",
+     "name": "阿拉伯香料手抓饭（Kabsa）",
+     "cos": 0.9127
+    }
+   ]
+  },
+  {
+   "id": "feilvbin-cu-jiangyou-menji",
+   "name": "菲律宾醋酱油焖鸡（Adobo）配饭",
+   "src": "library",
+   "top3": [
+    {
+     "id": "kediwowa-menji-fan",
+     "name": "科特迪瓦密封焖鸡配饭",
+     "cos": 0.9322
+    },
+    {
+     "id": "hainan-jifan-jiacchang",
+     "name": "海南鸡饭（家常一锅简化）",
+     "cos": 0.9306
+    },
+    {
+     "id": "yangcong-ningmeng-ji-fan",
+     "name": "洋葱柠檬鸡一锅饭（Yassa 简化）",
+     "cos": 0.9281
+    }
+   ]
+  },
+  {
+   "id": "feilvbin-keke-nuomizhou",
+   "name": "菲律宾可可糯米粥（Champorado）",
+   "src": "library",
+   "top3": [
+    {
+     "id": "zhou-congee-wikibooks",
+     "name": "中式白粥（Congee）",
+     "cos": 0.9116
+    },
+    {
+     "id": "yexiang-mifan",
+     "name": "椰香米饭",
+     "cos": 0.9088
+    },
+    {
+     "id": "feilvbin-cu-jiangyou-menji",
+     "name": "菲律宾醋酱油焖鸡（Adobo）配饭",
+     "cos": 0.8928
+    }
+   ]
+  },
+  {
+   "id": "galidou-tudou-niurou",
+   "name": "咖喱土豆牛肉一锅",
+   "src": "library",
+   "top3": [
+    {
+     "id": "mashaman-galidou-yiguo",
+     "name": "马沙曼咖喱一锅",
+     "cos": 0.9278
+    },
+    {
+     "id": "jirou-galidou-yiguo",
+     "name": "鸡肉咖喱一锅饭",
+     "cos": 0.9192
+    },
+    {
+     "id": "sililanka-yu-galidou",
+     "name": "斯里兰卡鱼咖喱一锅",
+     "cos": 0.8973
+    }
+   ]
+  },
+  {
+   "id": "galifen-putao-ganfan",
+   "name": "咖喱葡萄干焖饭",
+   "src": "library",
+   "top3": [
+    {
+     "id": "yindu-huangyou-biandoufan",
+     "name": "印度黄油洋葱扁豆饭",
+     "cos": 0.9223
+    },
+    {
+     "id": "jiandan-biryani-wikibooks",
+     "name": "简易鸡肉香饭（Simple Biryani）",
+     "cos": 0.9145
+    },
+    {
+     "id": "jidan-wandou-galifan",
+     "name": "鸡蛋豌豆咖喱饭",
+     "cos": 0.9128
+    }
+   ]
+  },
+  {
+   "id": "gelunbiya-zaza-tangfan",
+   "name": "哥伦比亚杂菜炖汤配饭",
+   "src": "library",
+   "top3": [
+    {
+     "id": "guba-jifan-caifan",
+     "name": "古巴鸡肉菜饭",
+     "cos": 0.9233
+    },
+    {
+     "id": "boduolige-jirou-tangfan",
+     "name": "波多黎各鸡肉汤泡饭（Asopao）",
+     "cos": 0.9172
+    },
+    {
+     "id": "jambalaya-wikibooks",
+     "name": "路易斯安那什锦饭（Jambalaya）",
+     "cos": 0.9122
+    }
+   ]
+  },
+  {
+   "id": "guba-jifan-caifan",
+   "name": "古巴鸡肉菜饭",
+   "src": "library",
+   "top3": [
+    {
+     "id": "hainan-jifan-jiacchang",
+     "name": "海南鸡饭（家常一锅简化）",
+     "cos": 0.9249
+    },
+    {
+     "id": "xibanya-paella-jianhua",
+     "name": "西班牙肉菜饭（Paella 家常）",
+     "cos": 0.9248
+    },
+    {
+     "id": "gelunbiya-zaza-tangfan",
+     "name": "哥伦比亚杂菜炖汤配饭",
+     "cos": 0.9233
+    }
+   ]
+  },
+  {
+   "id": "hainan-jifan-jiacchang",
+   "name": "海南鸡饭（家常一锅简化）",
+   "src": "library",
+   "top3": [
+    {
+     "id": "yangcong-ningmeng-ji-fan",
+     "name": "洋葱柠檬鸡一锅饭（Yassa 简化）",
+     "cos": 0.945
+    },
+    {
+     "id": "feilvbin-cu-jiangyou-menji",
+     "name": "菲律宾醋酱油焖鸡（Adobo）配饭",
+     "cos": 0.9306
+    },
+    {
+     "id": "jirou-xiangfan-jiacchang",
+     "name": "鸡肉香饭（家常 Biryani 简化）",
+     "cos": 0.9252
+    }
+   ]
+  },
+  {
+   "id": "haiwan-xiangliao-menfan",
+   "name": "海湾香料焖饭（Machboos）",
+   "src": "library",
+   "top3": [
+    {
+     "id": "alabo-xiangliao-shouzhafan",
+     "name": "阿拉伯香料手抓饭（Kabsa）",
+     "cos": 0.9389
+    },
+    {
+     "id": "jirou-xiangfan-jiacchang",
+     "name": "鸡肉香饭（家常 Biryani 简化）",
+     "cos": 0.9185
+    },
+    {
+     "id": "mengjiala-xiangchao-zafan",
+     "name": "孟加拉香炒杂粮饭（Khichuri）",
+     "cos": 0.9151
+    }
+   ]
+  },
+  {
+   "id": "haixian-huifan",
+   "name": "虾仁鱿鱼烩饭",
+   "src": "library",
+   "top3": [
+    {
+     "id": "moji-huifan",
+     "name": "墨汁海鲜烩饭",
+     "cos": 0.9548
+    },
+    {
+     "id": "huifan-jichu-wikibooks",
+     "name": "基础意式烩饭（Risotto）",
+     "cos": 0.9313
+    },
+    {
+     "id": "pijiu-nailao-huifan",
+     "name": "啤酒奶酪烩饭",
+     "cos": 0.9271
+    }
+   ]
+  },
+  {
+   "id": "hongdou-mifan",
+   "name": "红豆米饭（Gallo Pinto）",
+   "src": "library",
+   "top3": [
+    {
+     "id": "yamaijia-yeixiang-hongdoufan",
+     "name": "牙买加椰香红豆饭",
+     "cos": 0.9294
+    },
+    {
+     "id": "aiji-mifan-biandou-yiguo",
+     "name": "埃及米饭扁豆一锅（Koshari 简化）",
+     "cos": 0.9281
+    },
+    {
+     "id": "boduolige-gezi-doufan",
+     "name": "波多黎各鸽子豆饭（Arroz con Gandules）",
+     "cos": 0.9227
+    }
+   ]
+  },
+  {
+   "id": "huifan-jichu-wikibooks",
+   "name": "基础意式烩饭（Risotto）",
+   "src": "library",
+   "top3": [
+    {
+     "id": "moji-huifan",
+     "name": "墨汁海鲜烩饭",
+     "cos": 0.944
+    },
+    {
+     "id": "nanguang-huifan",
+     "name": "南瓜烩饭",
+     "cos": 0.9391
+    },
+    {
+     "id": "milan-huifan",
+     "name": "米兰藏红花烩饭",
+     "cos": 0.939
+    }
+   ]
+  },
+  {
+   "id": "jambalaya-wikibooks",
+   "name": "路易斯安那什锦饭（Jambalaya）",
+   "src": "library",
+   "top3": [
+    {
+     "id": "xibanya-paella-jianhua",
+     "name": "西班牙肉菜饭（Paella 家常）",
+     "cos": 0.9227
+    },
+    {
+     "id": "guba-jifan-caifan",
+     "name": "古巴鸡肉菜饭",
+     "cos": 0.9198
+    },
+    {
+     "id": "luzhuan-neizang-mifan",
+     "name": "路易斯安那内脏焖饭（Dirty Rice）",
+     "cos": 0.9173
+    }
+   ]
+  },
+  {
+   "id": "jiana-doufan-waakye",
+   "name": "加纳豆饭（Waakye）",
+   "src": "library",
+   "top3": [
+    {
+     "id": "zanbiya-dou-menfan",
+     "name": "赞比亚番茄豆焖饭",
+     "cos": 0.9069
+    },
+    {
+     "id": "biandou-fan-yiguo",
+     "name": "扁豆饭一锅（Dal Bhat 简化）",
+     "cos": 0.895
+    },
+    {
+     "id": "hongdou-mifan",
+     "name": "红豆米饭（Gallo Pinto）",
+     "cos": 0.8929
+    }
+   ]
+  },
+  {
+   "id": "jiandan-biryani-wikibooks",
+   "name": "简易鸡肉香饭（Simple Biryani）",
+   "src": "library",
+   "top3": [
+    {
+     "id": "jirou-xiangfan-jiacchang",
+     "name": "鸡肉香饭（家常 Biryani 简化）",
+     "cos": 0.9641
+    },
+    {
+     "id": "alabo-xiangliao-shouzhafan",
+     "name": "阿拉伯香料手抓饭（Kabsa）",
+     "cos": 0.9254
+    },
+    {
+     "id": "jirou-shouzhafan",
+     "name": "鸡肉手抓饭（家常一锅简化）",
+     "cos": 0.921
+    }
+   ]
+  },
+  {
+   "id": "jidan-wandou-galifan",
+   "name": "鸡蛋豌豆咖喱饭",
+   "src": "library",
+   "top3": [
+    {
+     "id": "galifen-putao-ganfan",
+     "name": "咖喱葡萄干焖饭",
+     "cos": 0.9128
+    },
+    {
+     "id": "yenai-yu-galifan",
+     "name": "椰奶鱼咖喱饭",
+     "cos": 0.9125
+    },
+    {
+     "id": "yingshi-xunyu-jidanfan",
+     "name": "英式熏鱼蛋饭（Kedgeree）",
+     "cos": 0.9085
+    }
+   ]
+  },
+  {
+   "id": "jieke-xunrou-wandoufan",
+   "name": "捷克熏肉豌豆饭",
+   "src": "library",
+   "top3": [
+    {
+     "id": "peigen-heiyandou-menfan",
+     "name": "培根黑眼豆焖饭（Hoppin John）",
+     "cos": 0.913
+    },
+    {
+     "id": "xiangchang-tudou-menfan",
+     "name": "香肠土豆焖饭",
+     "cos": 0.9045
+    },
+    {
+     "id": "demoxi-xiangchang-menfan",
+     "name": "德州墨式香肠焖饭",
+     "cos": 0.9
+    }
+   ]
+  },
+  {
+   "id": "jinqiangyu-wandou-nailaofan",
+   "name": "金枪鱼豌豆奶酪饭",
+   "src": "library",
+   "top3": [
+    {
+     "id": "wandou-nailao-huifan",
+     "name": "豌豆奶酪烩饭",
+     "cos": 0.912
+    },
+    {
+     "id": "fanqie-zhi-zhuafan",
+     "name": "番茄汁抓饭",
+     "cos": 0.8965
+    },
+    {
+     "id": "qingcai-doufu-tangpaofan",
+     "name": "青菜豆腐汤泡饭",
+     "cos": 0.8958
+    }
+   ]
+  },
+  {
+   "id": "jirou-chorizo-zanghonghua-fan",
+   "name": "鸡肉香肠藏红花焖饭",
+   "src": "library",
+   "top3": [
+    {
+     "id": "xiangchang-tudou-menfan",
+     "name": "香肠土豆焖饭",
+     "cos": 0.9241
+    },
+    {
+     "id": "pushi-bohe-jifan",
+     "name": "葡式薄荷香菜鸡饭",
+     "cos": 0.9208
+    },
+    {
+     "id": "hainan-jifan-jiacchang",
+     "name": "海南鸡饭（家常一锅简化）",
+     "cos": 0.9168
+    }
+   ]
+  },
+  {
+   "id": "jirou-galidou-yiguo",
+   "name": "鸡肉咖喱一锅饭",
+   "src": "library",
+   "top3": [
+    {
+     "id": "jirou-shouzhafan",
+     "name": "鸡肉手抓饭（家常一锅简化）",
+     "cos": 0.9276
+    },
+    {
+     "id": "galidou-tudou-niurou",
+     "name": "咖喱土豆牛肉一锅",
+     "cos": 0.9192
+    },
+    {
+     "id": "yangcong-ningmeng-ji-fan",
+     "name": "洋葱柠檬鸡一锅饭（Yassa 简化）",
+     "cos": 0.9052
+    }
+   ]
+  },
+  {
+   "id": "jirou-shouzhafan",
+   "name": "鸡肉手抓饭（家常一锅简化）",
+   "src": "library",
+   "top3": [
+    {
+     "id": "jirou-galidou-yiguo",
+     "name": "鸡肉咖喱一锅饭",
+     "cos": 0.9276
+    },
+    {
+     "id": "tuerqi-jirou-fanqie-zhuafan",
+     "name": "土耳其番茄鸡肉抓饭",
+     "cos": 0.9257
+    },
+    {
+     "id": "jirou-xiangfan-jiacchang",
+     "name": "鸡肉香饭（家常 Biryani 简化）",
+     "cos": 0.9229
+    }
+   ]
+  },
+  {
+   "id": "jirou-tudou-mifan-tang",
+   "name": "鸡肉土豆汤泡饭",
+   "src": "library",
+   "top3": [
+    {
+     "id": "qiukui-ji-tangfan",
+     "name": "秋葵鸡汤泡饭",
+     "cos": 0.9435
+    },
+    {
+     "id": "boduolige-jirou-tangfan",
+     "name": "波多黎各鸡肉汤泡饭（Asopao）",
+     "cos": 0.9319
+    },
+    {
+     "id": "jirou-chorizo-zanghonghua-fan",
+     "name": "鸡肉香肠藏红花焖饭",
+     "cos": 0.9158
+    }
+   ]
+  },
+  {
+   "id": "jirou-xiangfan-jiacchang",
+   "name": "鸡肉香饭（家常 Biryani 简化）",
+   "src": "library",
+   "top3": [
+    {
+     "id": "jiandan-biryani-wikibooks",
+     "name": "简易鸡肉香饭（Simple Biryani）",
+     "cos": 0.9641
+    },
+    {
+     "id": "alabo-xiangliao-shouzhafan",
+     "name": "阿拉伯香料手抓饭（Kabsa）",
+     "cos": 0.9347
+    },
+    {
+     "id": "hainan-jifan-jiacchang",
+     "name": "海南鸡饭（家常一锅简化）",
+     "cos": 0.9252
+    }
+   ]
+  },
+  {
+   "id": "jollof-tchari-wikibooks",
+   "name": "西非 Jollof 番茄焖饭（Tchari）",
+   "src": "library",
+   "top3": [
+    {
+     "id": "xifei-fanqie-menfan",
+     "name": "西非番茄焖饭（Jollof）",
+     "cos": 0.9603
+    },
+    {
+     "id": "nigerian-jollof-wikibooks",
+     "name": "尼日利亚 Jollof 焖饭",
+     "cos": 0.958
+    },
+    {
+     "id": "zhade-xiangliao-fanqiefan",
+     "name": "乍得香料番茄饭（Diri Na Njar）",
+     "cos": 0.9443
+    }
+   ]
+  },
+  {
+   "id": "kaoxiang-doucai-jufan",
+   "name": "烤箱蔬菜豆焗饭",
+   "src": "library",
+   "top3": [
+    {
+     "id": "zanbiya-dou-menfan",
+     "name": "赞比亚番茄豆焖饭",
+     "cos": 0.8999
+    },
+    {
+     "id": "maerta-fanqie-rouji-kaofan",
+     "name": "马耳他番茄肉酱焗饭（Ross il-Forn）",
+     "cos": 0.8999
+    },
+    {
+     "id": "benachin-wikibooks",
+     "name": "冈比亚一锅肉菜饭（Benachin）",
+     "cos": 0.8987
+    }
+   ]
+  },
+  {
+   "id": "kediwowa-menji-fan",
+   "name": "科特迪瓦密封焖鸡配饭",
+   "src": "library",
+   "top3": [
+    {
+     "id": "yangcong-ningmeng-ji-fan",
+     "name": "洋葱柠檬鸡一锅饭（Yassa 简化）",
+     "cos": 0.9369
+    },
+    {
+     "id": "xifei-fanqie-menfan",
+     "name": "西非番茄焖饭（Jollof）",
+     "cos": 0.9331
+    },
+    {
+     "id": "feilvbin-cu-jiangyou-menji",
+     "name": "菲律宾醋酱油焖鸡（Adobo）配饭",
+     "cos": 0.9322
+    }
+   ]
+  },
+  {
+   "id": "lachang-qingdou-menfan",
+   "name": "腊肠青豆焖饭",
+   "src": "library",
+   "top3": [
+    {
+     "id": "xiangchang-tudou-menfan",
+     "name": "香肠土豆焖饭",
+     "cos": 0.9394
+    },
+    {
+     "id": "xiaren-xiancai-menfan",
+     "name": "虾仁鲜蔬焖饭",
+     "cos": 0.9188
+    },
+    {
+     "id": "yinian-doufu-menfan",
+     "name": "香菇豆腐焖饭",
+     "cos": 0.9121
+    }
+   ]
+  },
+  {
+   "id": "lajiao-nailao-peifan",
+   "name": "辣椒奶酪一锅配饭（Ema Datshi）",
+   "src": "library",
+   "top3": [
+    {
+     "id": "fanqie-jidan-gaifan",
+     "name": "番茄鸡蛋盖饭",
+     "cos": 0.9054
+    },
+    {
+     "id": "benachin-wikibooks",
+     "name": "冈比亚一锅肉菜饭（Benachin）",
+     "cos": 0.9013
+    },
+    {
+     "id": "biandou-fan-yiguo",
+     "name": "扁豆饭一锅（Dal Bhat 简化）",
+     "cos": 0.899
+    }
+   ]
+  },
+  {
+   "id": "luroufan",
+   "name": "台式卤肉饭（一锅浇饭）",
+   "src": "library",
+   "top3": [
+    {
+     "id": "zhupaigaifan",
+     "name": "猪排盖饭（家常简化）",
+     "cos": 0.9305
+    },
+    {
+     "id": "paocai-tang-paofan",
+     "name": "泡菜豆腐汤泡饭",
+     "cos": 0.9283
+    },
+    {
+     "id": "baxi-heidou-dun",
+     "name": "巴西黑豆炖肉（配饭）",
+     "cos": 0.9145
+    }
+   ]
+  },
+  {
+   "id": "luzhuan-neizang-mifan",
+   "name": "路易斯安那内脏焖饭（Dirty Rice）",
+   "src": "library",
+   "top3": [
+    {
+     "id": "jambalaya-wikibooks",
+     "name": "路易斯安那什锦饭（Jambalaya）",
+     "cos": 0.9173
+    },
+    {
+     "id": "demoxi-xiangchang-menfan",
+     "name": "德州墨式香肠焖饭",
+     "cos": 0.9104
+    },
+    {
+     "id": "benachin-wikibooks",
+     "name": "冈比亚一锅肉菜饭（Benachin）",
+     "cos": 0.9052
+    }
+   ]
+  },
+  {
+   "id": "maerta-fanqie-rouji-kaofan",
+   "name": "马耳他番茄肉酱焗饭（Ross il-Forn）",
+   "src": "library",
+   "top3": [
+    {
+     "id": "benachin-wikibooks",
+     "name": "冈比亚一锅肉菜饭（Benachin）",
+     "cos": 0.9072
+    },
+    {
+     "id": "fanqie-jidan-gaifan",
+     "name": "番茄鸡蛋盖饭",
+     "cos": 0.9061
+    },
+    {
+     "id": "nigerian-jollof-wikibooks",
+     "name": "尼日利亚 Jollof 焖饭",
+     "cos": 0.9023
+    }
+   ]
+  },
+  {
+   "id": "mashaman-galidou-yiguo",
+   "name": "马沙曼咖喱一锅",
+   "src": "library",
+   "top3": [
+    {
+     "id": "sililanka-yu-galidou",
+     "name": "斯里兰卡鱼咖喱一锅",
+     "cos": 0.9334
+    },
+    {
+     "id": "galidou-tudou-niurou",
+     "name": "咖喱土豆牛肉一锅",
+     "cos": 0.9278
+    },
+    {
+     "id": "yenai-yu-galifan",
+     "name": "椰奶鱼咖喱饭",
+     "cos": 0.906
+    }
+   ]
+  },
+  {
+   "id": "meishi-jirou-maifan",
+   "name": "美式鸡肉埋饭",
+   "src": "library",
+   "top3": [
+    {
+     "id": "pushi-bohe-jifan",
+     "name": "葡式薄荷香菜鸡饭",
+     "cos": 0.9226
+    },
+    {
+     "id": "jirou-chorizo-zanghonghua-fan",
+     "name": "鸡肉香肠藏红花焖饭",
+     "cos": 0.9132
+    },
+    {
+     "id": "hainan-jifan-jiacchang",
+     "name": "海南鸡饭（家常一锅简化）",
+     "cos": 0.9064
+    }
+   ]
+  },
+  {
+   "id": "mengjiala-xiangchao-zafan",
+   "name": "孟加拉香炒杂粮饭（Khichuri）",
+   "src": "library",
+   "top3": [
+    {
+     "id": "biandou-fan-yiguo",
+     "name": "扁豆饭一锅（Dal Bhat 简化）",
+     "cos": 0.9241
+    },
+    {
+     "id": "haiwan-xiangliao-menfan",
+     "name": "海湾香料焖饭（Machboos）",
+     "cos": 0.9151
+    },
+    {
+     "id": "jirou-xiangfan-jiacchang",
+     "name": "鸡肉香饭（家常 Biryani 简化）",
+     "cos": 0.9119
+    }
+   ]
+  },
+  {
+   "id": "milan-huifan",
+   "name": "米兰藏红花烩饭",
+   "src": "library",
+   "top3": [
+    {
+     "id": "huifan-jichu-wikibooks",
+     "name": "基础意式烩饭（Risotto）",
+     "cos": 0.939
+    },
+    {
+     "id": "moji-huifan",
+     "name": "墨汁海鲜烩饭",
+     "cos": 0.9377
+    },
+    {
+     "id": "pijiu-nailao-huifan",
+     "name": "啤酒奶酪烩饭",
+     "cos": 0.9272
+    }
+   ]
+  },
+  {
+   "id": "mogu-huifan",
+   "name": "蘑菇烩饭",
+   "src": "library",
+   "top3": [
+    {
+     "id": "huifan-jichu-wikibooks",
+     "name": "基础意式烩饭（Risotto）",
+     "cos": 0.9383
+    },
+    {
+     "id": "milan-huifan",
+     "name": "米兰藏红花烩饭",
+     "cos": 0.9209
+    },
+    {
+     "id": "wandou-nailao-huifan",
+     "name": "豌豆奶酪烩饭",
+     "cos": 0.9194
+    }
+   ]
+  },
+  {
+   "id": "moji-huifan",
+   "name": "墨汁海鲜烩饭",
+   "src": "library",
+   "top3": [
+    {
+     "id": "haixian-huifan",
+     "name": "虾仁鱿鱼烩饭",
+     "cos": 0.9548
+    },
+    {
+     "id": "huifan-jichu-wikibooks",
+     "name": "基础意式烩饭（Risotto）",
+     "cos": 0.944
+    },
+    {
+     "id": "milan-huifan",
+     "name": "米兰藏红花烩饭",
+     "cos": 0.9377
+    }
+   ]
+  },
+  {
+   "id": "nanguang-huifan",
+   "name": "南瓜烩饭",
+   "src": "library",
+   "top3": [
+    {
+     "id": "huifan-jichu-wikibooks",
+     "name": "基础意式烩饭（Risotto）",
+     "cos": 0.9391
+    },
+    {
+     "id": "pijiu-nailao-huifan",
+     "name": "啤酒奶酪烩饭",
+     "cos": 0.9365
+    },
+    {
+     "id": "milan-huifan",
+     "name": "米兰藏红花烩饭",
+     "cos": 0.9245
+    }
+   ]
+  },
+  {
+   "id": "nigerian-jollof-wikibooks",
+   "name": "尼日利亚 Jollof 焖饭",
+   "src": "library",
+   "top3": [
+    {
+     "id": "xifei-fanqie-menfan",
+     "name": "西非番茄焖饭（Jollof）",
+     "cos": 0.9583
+    },
+    {
+     "id": "jollof-tchari-wikibooks",
+     "name": "西非 Jollof 番茄焖饭（Tchari）",
+     "cos": 0.958
+    },
+    {
+     "id": "benachin-wikibooks",
+     "name": "冈比亚一锅肉菜饭（Benachin）",
+     "cos": 0.9378
+    }
+   ]
+  },
+  {
+   "id": "ningmeng-ji-taji",
+   "name": "柠檬鸡塔吉锅（一锅炖）",
+   "src": "library",
+   "top3": [
+    {
+     "id": "yangcong-ningmeng-ji-fan",
+     "name": "洋葱柠檬鸡一锅饭（Yassa 简化）",
+     "cos": 0.9399
+    },
+    {
+     "id": "kediwowa-menji-fan",
+     "name": "科特迪瓦密封焖鸡配饭",
+     "cos": 0.9294
+    },
+    {
+     "id": "hainan-jifan-jiacchang",
+     "name": "海南鸡饭（家常一锅简化）",
+     "cos": 0.9204
+    }
+   ]
+  },
+  {
+   "id": "niriliya-zonglv-yufan",
+   "name": "尼日利亚棕榈鱼焖饭（Banga Rice）",
+   "src": "library",
+   "top3": [
+    {
+     "id": "yoruba-zongyou-mifan",
+     "name": "约鲁巴棕榈油米饭（Iresi Eyin）",
+     "cos": 0.9238
+    },
+    {
+     "id": "nigerian-jollof-wikibooks",
+     "name": "尼日利亚 Jollof 焖饭",
+     "cos": 0.9045
+    },
+    {
+     "id": "jollof-tchari-wikibooks",
+     "name": "西非 Jollof 番茄焖饭（Tchari）",
+     "cos": 0.9042
+    }
+   ]
+  },
+  {
+   "id": "niudon-gaifan",
+   "name": "日式牛丼盖饭",
+   "src": "library",
+   "top3": [
+    {
+     "id": "zhupaigaifan",
+     "name": "猪排盖饭（家常简化）",
+     "cos": 0.9172
+    },
+    {
+     "id": "niurou-mifan-tang",
+     "name": "牛肉米汤",
+     "cos": 0.8993
+    },
+    {
+     "id": "luroufan",
+     "name": "台式卤肉饭（一锅浇饭）",
+     "cos": 0.8959
+    }
+   ]
+  },
+  {
+   "id": "niurou-mifan-tang",
+   "name": "牛肉米汤",
+   "src": "library",
+   "top3": [
+    {
+     "id": "dongfei-niurou-zhuafan",
+     "name": "东非牛肉抓饭",
+     "cos": 0.9136
+    },
+    {
+     "id": "fanqie-niunan-menfan",
+     "name": "番茄牛腩焖饭",
+     "cos": 0.908
+    },
+    {
+     "id": "jirou-tudou-mifan-tang",
+     "name": "鸡肉土豆汤泡饭",
+     "cos": 0.9073
+    }
+   ]
+  },
+  {
+   "id": "paigu-yumi-menfan",
+   "name": "排骨玉米焖饭",
+   "src": "library",
+   "top3": [
+    {
+     "id": "xiaren-xiancai-menfan",
+     "name": "虾仁鲜蔬焖饭",
+     "cos": 0.9129
+    },
+    {
+     "id": "fanqie-niunan-menfan",
+     "name": "番茄牛腩焖饭",
+     "cos": 0.9102
+    },
+    {
+     "id": "yinian-doufu-menfan",
+     "name": "香菇豆腐焖饭",
+     "cos": 0.9077
+    }
+   ]
+  },
+  {
+   "id": "paocai-tang-paofan",
+   "name": "泡菜豆腐汤泡饭",
+   "src": "library",
+   "top3": [
+    {
+     "id": "luroufan",
+     "name": "台式卤肉饭（一锅浇饭）",
+     "cos": 0.9283
+    },
+    {
+     "id": "qingcai-doufu-tangpaofan",
+     "name": "青菜豆腐汤泡饭",
+     "cos": 0.9217
+    },
+    {
+     "id": "baicai-doufu-menfan",
+     "name": "白菜豆腐焖饭",
+     "cos": 0.8977
+    }
+   ]
+  },
+  {
+   "id": "peigen-heiyandou-menfan",
+   "name": "培根黑眼豆焖饭（Hoppin John）",
+   "src": "library",
+   "top3": [
+    {
+     "id": "jieke-xunrou-wandoufan",
+     "name": "捷克熏肉豌豆饭",
+     "cos": 0.913
+    },
+    {
+     "id": "baxi-heidou-dun",
+     "name": "巴西黑豆炖肉（配饭）",
+     "cos": 0.9059
+    },
+    {
+     "id": "meishi-jirou-maifan",
+     "name": "美式鸡肉埋饭",
+     "cos": 0.9056
+    }
+   ]
+  },
+  {
+   "id": "pidan-shourou-zhou",
+   "name": "皮蛋瘦肉粥",
+   "src": "library",
+   "top3": [
+    {
+     "id": "zhou-congee-wikibooks",
+     "name": "中式白粥（Congee）",
+     "cos": 0.9259
+    },
+    {
+     "id": "luroufan",
+     "name": "台式卤肉饭（一锅浇饭）",
+     "cos": 0.9108
+    },
+    {
+     "id": "zhupaigaifan",
+     "name": "猪排盖饭（家常简化）",
+     "cos": 0.9044
+    }
+   ]
+  },
+  {
+   "id": "pijiu-nailao-huifan",
+   "name": "啤酒奶酪烩饭",
+   "src": "library",
+   "top3": [
+    {
+     "id": "wandou-nailao-huifan",
+     "name": "豌豆奶酪烩饭",
+     "cos": 0.9388
+    },
+    {
+     "id": "huifan-jichu-wikibooks",
+     "name": "基础意式烩饭（Risotto）",
+     "cos": 0.9366
+    },
+    {
+     "id": "nanguang-huifan",
+     "name": "南瓜烩饭",
+     "cos": 0.9365
+    }
+   ]
+  },
+  {
+   "id": "pushi-bohe-jifan",
+   "name": "葡式薄荷香菜鸡饭",
+   "src": "library",
+   "top3": [
+    {
+     "id": "meishi-jirou-maifan",
+     "name": "美式鸡肉埋饭",
+     "cos": 0.9226
+    },
+    {
+     "id": "jirou-chorizo-zanghonghua-fan",
+     "name": "鸡肉香肠藏红花焖饭",
+     "cos": 0.9208
+    },
+    {
+     "id": "yangcong-ningmeng-ji-fan",
+     "name": "洋葱柠檬鸡一锅饭（Yassa 简化）",
+     "cos": 0.9173
+    }
+   ]
+  },
+  {
+   "id": "pushi-yangrou-menfan",
+   "name": "葡式藏红花羊肉焖饭",
+   "src": "library",
+   "top3": [
+    {
+     "id": "yangpai-tudou-kaofan",
+     "name": "羊排土豆藏红花烤饭",
+     "cos": 0.9236
+    },
+    {
+     "id": "yishi-mifan-pilaf-wikibooks",
+     "name": "意式香草红酒饭（Italian Rice Pilaf）",
+     "cos": 0.9117
+    },
+    {
+     "id": "pushi-bohe-jifan",
+     "name": "葡式薄荷香菜鸡饭",
+     "cos": 0.9111
+    }
+   ]
+  },
+  {
+   "id": "qiezi-roumo-menfan",
+   "name": "茄子肉末焖饭",
+   "src": "library",
+   "top3": [
+    {
+     "id": "roumi-qingcai-fan",
+     "name": "肉糜青菜饭",
+     "cos": 0.9232
+    },
+    {
+     "id": "fanqie-niunan-menfan",
+     "name": "番茄牛腩焖饭",
+     "cos": 0.9075
+    },
+    {
+     "id": "lachang-qingdou-menfan",
+     "name": "腊肠青豆焖饭",
+     "cos": 0.9069
+    }
+   ]
+  },
+  {
+   "id": "qingcai-doufu-tangpaofan",
+   "name": "青菜豆腐汤泡饭",
+   "src": "library",
+   "top3": [
+    {
+     "id": "paocai-tang-paofan",
+     "name": "泡菜豆腐汤泡饭",
+     "cos": 0.9217
+    },
+    {
+     "id": "baicai-doufu-menfan",
+     "name": "白菜豆腐焖饭",
+     "cos": 0.9202
+    },
+    {
+     "id": "jirou-tudou-mifan-tang",
+     "name": "鸡肉土豆汤泡饭",
+     "cos": 0.9076
+    }
+   ]
+  },
+  {
+   "id": "qiukui-ji-tangfan",
+   "name": "秋葵鸡汤泡饭",
+   "src": "library",
+   "top3": [
+    {
+     "id": "jirou-tudou-mifan-tang",
+     "name": "鸡肉土豆汤泡饭",
+     "cos": 0.9435
+    },
+    {
+     "id": "boduolige-jirou-tangfan",
+     "name": "波多黎各鸡肉汤泡饭（Asopao）",
+     "cos": 0.9157
+    },
+    {
+     "id": "tuerqi-jirou-fanqie-zhuafan",
+     "name": "土耳其番茄鸡肉抓饭",
+     "cos": 0.9112
+    }
+   ]
+  },
+  {
+   "id": "roumi-qingcai-fan",
+   "name": "肉糜青菜饭",
+   "src": "library",
+   "top3": [
+    {
+     "id": "qiezi-roumo-menfan",
+     "name": "茄子肉末焖饭",
+     "cos": 0.9232
+    },
+    {
+     "id": "benachin-wikibooks",
+     "name": "冈比亚一锅肉菜饭（Benachin）",
+     "cos": 0.9084
+    },
+    {
+     "id": "luzhuan-neizang-mifan",
+     "name": "路易斯安那内脏焖饭（Dirty Rice）",
+     "cos": 0.9015
+    }
+   ]
+  },
+  {
+   "id": "roumo-yingzui-dou-zhuafan",
+   "name": "肉末鹰嘴豆抓饭",
+   "src": "library",
+   "top3": [
+    {
+     "id": "jiandan-biryani-wikibooks",
+     "name": "简易鸡肉香饭（Simple Biryani）",
+     "cos": 0.9202
+    },
+    {
+     "id": "dongfei-niurou-zhuafan",
+     "name": "东非牛肉抓饭",
+     "cos": 0.9179
+    },
+    {
+     "id": "asaibaijiang-shouzhafan",
+     "name": "阿塞拜疆手抓饭（Shah Plov 简化）",
+     "cos": 0.9163
+    }
+   ]
+  },
+  {
+   "id": "saineijiaer-yucaifan",
+   "name": "塞内加尔鱼菜饭（Boule-Di）",
+   "src": "library",
+   "top3": [
+    {
+     "id": "jollof-tchari-wikibooks",
+     "name": "西非 Jollof 番茄焖饭（Tchari）",
+     "cos": 0.9191
+    },
+    {
+     "id": "benachin-wikibooks",
+     "name": "冈比亚一锅肉菜饭（Benachin）",
+     "cos": 0.9188
+    },
+    {
+     "id": "alikante-yufan",
+     "name": "阿利坎特鱼菜饭",
+     "cos": 0.9148
+    }
+   ]
+  },
+  {
+   "id": "samola-zhurou-menfan",
+   "name": "萨莫拉猪肉焖饭",
+   "src": "library",
+   "top3": [
+    {
+     "id": "demoxi-xiangchang-menfan",
+     "name": "德州墨式香肠焖饭",
+     "cos": 0.9077
+    },
+    {
+     "id": "nigerian-jollof-wikibooks",
+     "name": "尼日利亚 Jollof 焖饭",
+     "cos": 0.905
+    },
+    {
+     "id": "qiezi-roumo-menfan",
+     "name": "茄子肉末焖饭",
+     "cos": 0.9043
+    }
+   ]
+  },
+  {
+   "id": "sililanka-yu-galidou",
+   "name": "斯里兰卡鱼咖喱一锅",
+   "src": "library",
+   "top3": [
+    {
+     "id": "yenai-yu-galifan",
+     "name": "椰奶鱼咖喱饭",
+     "cos": 0.9363
+    },
+    {
+     "id": "mashaman-galidou-yiguo",
+     "name": "马沙曼咖喱一锅",
+     "cos": 0.9334
+    },
+    {
+     "id": "jirou-galidou-yiguo",
+     "name": "鸡肉咖喱一锅饭",
+     "cos": 0.8996
+    }
+   ]
+  },
+  {
+   "id": "tuerqi-jirou-fanqie-zhuafan",
+   "name": "土耳其番茄鸡肉抓饭",
+   "src": "library",
+   "top3": [
+    {
+     "id": "fanqie-zhi-zhuafan",
+     "name": "番茄汁抓饭",
+     "cos": 0.927
+    },
+    {
+     "id": "jirou-shouzhafan",
+     "name": "鸡肉手抓饭（家常一锅简化）",
+     "cos": 0.9257
+    },
+    {
+     "id": "alabo-xiangliao-shouzhafan",
+     "name": "阿拉伯香料手抓饭（Kabsa）",
+     "cos": 0.9218
+    }
+   ]
+  },
+  {
+   "id": "walunxiya-moyu-caifan",
+   "name": "瓦伦西亚墨鱼汁菜饭",
+   "src": "library",
+   "top3": [
+    {
+     "id": "alikante-yufan",
+     "name": "阿利坎特鱼菜饭",
+     "cos": 0.9139
+    },
+    {
+     "id": "haixian-huifan",
+     "name": "虾仁鱿鱼烩饭",
+     "cos": 0.9134
+    },
+    {
+     "id": "moji-huifan",
+     "name": "墨汁海鲜烩饭",
+     "cos": 0.9024
+    }
+   ]
+  },
+  {
+   "id": "wandou-nailao-huifan",
+   "name": "豌豆奶酪烩饭",
+   "src": "library",
+   "top3": [
+    {
+     "id": "pijiu-nailao-huifan",
+     "name": "啤酒奶酪烩饭",
+     "cos": 0.9388
+    },
+    {
+     "id": "huifan-jichu-wikibooks",
+     "name": "基础意式烩饭（Risotto）",
+     "cos": 0.9348
+    },
+    {
+     "id": "nanguang-huifan",
+     "name": "南瓜烩饭",
+     "cos": 0.923
+    }
+   ]
+  },
+  {
+   "id": "wuzibieke-shouzhafan",
+   "name": "乌兹别克手抓饭",
+   "src": "library",
+   "top3": [
+    {
+     "id": "afuhan-putaogan-shouzhafan",
+     "name": "阿富汗葡萄干手抓饭",
+     "cos": 0.9528
+    },
+    {
+     "id": "asaibaijiang-shouzhafan",
+     "name": "阿塞拜疆手抓饭（Shah Plov 简化）",
+     "cos": 0.938
+    },
+    {
+     "id": "roumo-yingzui-dou-zhuafan",
+     "name": "肉末鹰嘴豆抓饭",
+     "cos": 0.9089
+    }
+   ]
+  },
+  {
+   "id": "xiangchang-tudou-menfan",
+   "name": "香肠土豆焖饭",
+   "src": "library",
+   "top3": [
+    {
+     "id": "lachang-qingdou-menfan",
+     "name": "腊肠青豆焖饭",
+     "cos": 0.9394
+    },
+    {
+     "id": "jirou-chorizo-zanghonghua-fan",
+     "name": "鸡肉香肠藏红花焖饭",
+     "cos": 0.9241
+    },
+    {
+     "id": "demoxi-xiangchang-menfan",
+     "name": "德州墨式香肠焖饭",
+     "cos": 0.9193
+    }
+   ]
+  },
+  {
+   "id": "xiaren-xiancai-menfan",
+   "name": "虾仁鲜蔬焖饭",
+   "src": "library",
+   "top3": [
+    {
+     "id": "xinaoerliang-xiaren-menfan",
+     "name": "新奥尔良虾仁洋葱焖饭",
+     "cos": 0.9313
+    },
+    {
+     "id": "lachang-qingdou-menfan",
+     "name": "腊肠青豆焖饭",
+     "cos": 0.9188
+    },
+    {
+     "id": "yinian-doufu-menfan",
+     "name": "香菇豆腐焖饭",
+     "cos": 0.9168
+    }
+   ]
+  },
+  {
+   "id": "xibanya-paella-jianhua",
+   "name": "西班牙肉菜饭（Paella 家常）",
+   "src": "library",
+   "top3": [
+    {
+     "id": "guba-jifan-caifan",
+     "name": "古巴鸡肉菜饭",
+     "cos": 0.9248
+    },
+    {
+     "id": "jambalaya-wikibooks",
+     "name": "路易斯安那什锦饭（Jambalaya）",
+     "cos": 0.9227
+    },
+    {
+     "id": "hongdou-mifan",
+     "name": "红豆米饭（Gallo Pinto）",
+     "cos": 0.9219
+    }
+   ]
+  },
+  {
+   "id": "xifei-fanqie-menfan",
+   "name": "西非番茄焖饭（Jollof）",
+   "src": "library",
+   "top3": [
+    {
+     "id": "jollof-tchari-wikibooks",
+     "name": "西非 Jollof 番茄焖饭（Tchari）",
+     "cos": 0.9603
+    },
+    {
+     "id": "nigerian-jollof-wikibooks",
+     "name": "尼日利亚 Jollof 焖饭",
+     "cos": 0.9583
+    },
+    {
+     "id": "kediwowa-menji-fan",
+     "name": "科特迪瓦密封焖鸡配饭",
+     "cos": 0.9331
+    }
+   ]
+  },
+  {
+   "id": "xihulu-huifan",
+   "name": "西葫芦烩饭",
+   "src": "library",
+   "top3": [
+    {
+     "id": "nanguang-huifan",
+     "name": "南瓜烩饭",
+     "cos": 0.9233
+    },
+    {
+     "id": "wandou-nailao-huifan",
+     "name": "豌豆奶酪烩饭",
+     "cos": 0.9088
+    },
+    {
+     "id": "huifan-jichu-wikibooks",
+     "name": "基础意式烩饭（Risotto）",
+     "cos": 0.9072
+    }
+   ]
+  },
+  {
+   "id": "xinaoerliang-xiaren-menfan",
+   "name": "新奥尔良虾仁洋葱焖饭",
+   "src": "library",
+   "top3": [
+    {
+     "id": "xiaren-xiancai-menfan",
+     "name": "虾仁鲜蔬焖饭",
+     "cos": 0.9313
+    },
+    {
+     "id": "haixian-huifan",
+     "name": "虾仁鱿鱼烩饭",
+     "cos": 0.9107
+    },
+    {
+     "id": "yindu-huangyou-biandoufan",
+     "name": "印度黄油洋葱扁豆饭",
+     "cos": 0.9053
+    }
+   ]
+  },
+  {
+   "id": "xiongyali-dunrou",
+   "name": "匈牙利炖牛肉（配饭/面）",
+   "src": "library",
+   "top3": [
+    {
+     "id": "aierlan-yangrou-dun",
+     "name": "爱尔兰羊肉炖锅",
+     "cos": 0.9186
+    },
+    {
+     "id": "aiji-mifan-biandou-yiguo",
+     "name": "埃及米饭扁豆一锅（Koshari 简化）",
+     "cos": 0.8977
+    },
+    {
+     "id": "luroufan",
+     "name": "台式卤肉饭（一锅浇饭）",
+     "cos": 0.8974
+    }
+   ]
+  },
+  {
+   "id": "yamaijia-yeixiang-hongdoufan",
+   "name": "牙买加椰香红豆饭",
+   "src": "library",
+   "top3": [
+    {
+     "id": "yexiang-mifan",
+     "name": "椰香米饭",
+     "cos": 0.938
+    },
+    {
+     "id": "hongdou-mifan",
+     "name": "红豆米饭（Gallo Pinto）",
+     "cos": 0.9294
+    },
+    {
+     "id": "xifei-fanqie-menfan",
+     "name": "西非番茄焖饭（Jollof）",
+     "cos": 0.9201
+    }
+   ]
+  },
+  {
+   "id": "yangcong-ningmeng-ji-fan",
+   "name": "洋葱柠檬鸡一锅饭（Yassa 简化）",
+   "src": "library",
+   "top3": [
+    {
+     "id": "hainan-jifan-jiacchang",
+     "name": "海南鸡饭（家常一锅简化）",
+     "cos": 0.945
+    },
+    {
+     "id": "ningmeng-ji-taji",
+     "name": "柠檬鸡塔吉锅（一锅炖）",
+     "cos": 0.9399
+    },
+    {
+     "id": "kediwowa-menji-fan",
+     "name": "科特迪瓦密封焖鸡配饭",
+     "cos": 0.9369
+    }
+   ]
+  },
+  {
+   "id": "yangpai-tudou-kaofan",
+   "name": "羊排土豆藏红花烤饭",
+   "src": "library",
+   "top3": [
+    {
+     "id": "pushi-yangrou-menfan",
+     "name": "葡式藏红花羊肉焖饭",
+     "cos": 0.9236
+    },
+    {
+     "id": "aierlan-yangrou-dun",
+     "name": "爱尔兰羊肉炖锅",
+     "cos": 0.9051
+    },
+    {
+     "id": "xiongyali-dunrou",
+     "name": "匈牙利炖牛肉（配饭/面）",
+     "cos": 0.8963
+    }
+   ]
+  },
+  {
+   "id": "yenai-yu-galifan",
+   "name": "椰奶鱼咖喱饭",
+   "src": "library",
+   "top3": [
+    {
+     "id": "sililanka-yu-galidou",
+     "name": "斯里兰卡鱼咖喱一锅",
+     "cos": 0.9363
+    },
+    {
+     "id": "jidan-wandou-galifan",
+     "name": "鸡蛋豌豆咖喱饭",
+     "cos": 0.9125
+    },
+    {
+     "id": "mashaman-galidou-yiguo",
+     "name": "马沙曼咖喱一锅",
+     "cos": 0.906
+    }
+   ]
+  },
+  {
+   "id": "yexiang-mifan",
+   "name": "椰香米饭",
+   "src": "library",
+   "top3": [
+    {
+     "id": "yamaijia-yeixiang-hongdoufan",
+     "name": "牙买加椰香红豆饭",
+     "cos": 0.938
+    },
+    {
+     "id": "hainan-jifan-jiacchang",
+     "name": "海南鸡饭（家常一锅简化）",
+     "cos": 0.9136
+    },
+    {
+     "id": "yishi-mifan-pilaf-wikibooks",
+     "name": "意式香草红酒饭（Italian Rice Pilaf）",
+     "cos": 0.9116
+    }
+   ]
+  },
+  {
+   "id": "yilang-xiaobo-jifan",
+   "name": "伊朗小檗鸡肉饭（Zereshk）",
+   "src": "library",
+   "top3": [
+    {
+     "id": "jiandan-biryani-wikibooks",
+     "name": "简易鸡肉香饭（Simple Biryani）",
+     "cos": 0.9066
+    },
+    {
+     "id": "jirou-chorizo-zanghonghua-fan",
+     "name": "鸡肉香肠藏红花焖饭",
+     "cos": 0.9056
+    },
+    {
+     "id": "yishi-mifan-pilaf-wikibooks",
+     "name": "意式香草红酒饭（Italian Rice Pilaf）",
+     "cos": 0.8988
+    }
+   ]
+  },
+  {
+   "id": "yindu-huangyou-biandoufan",
+   "name": "印度黄油洋葱扁豆饭",
+   "src": "library",
+   "top3": [
+    {
+     "id": "zhongdong-biandou-fan",
+     "name": "中东扁豆饭（Mejadra）",
+     "cos": 0.9377
+    },
+    {
+     "id": "galifen-putao-ganfan",
+     "name": "咖喱葡萄干焖饭",
+     "cos": 0.9223
+    },
+    {
+     "id": "yishi-mifan-pilaf-wikibooks",
+     "name": "意式香草红酒饭（Italian Rice Pilaf）",
+     "cos": 0.9197
+    }
+   ]
+  },
+  {
+   "id": "yindu-luowangzi-fan",
+   "name": "南印罗望子饭（Puliyodarai）",
+   "src": "library",
+   "top3": [
+    {
+     "id": "hainan-jifan-jiacchang",
+     "name": "海南鸡饭（家常一锅简化）",
+     "cos": 0.905
+    },
+    {
+     "id": "yexiang-mifan",
+     "name": "椰香米饭",
+     "cos": 0.9045
+    },
+    {
+     "id": "zhade-xiangliao-fanqiefan",
+     "name": "乍得香料番茄饭（Diri Na Njar）",
+     "cos": 0.9042
+    }
+   ]
+  },
+  {
+   "id": "yingshi-xunyu-jidanfan",
+   "name": "英式熏鱼蛋饭（Kedgeree）",
+   "src": "library",
+   "top3": [
+    {
+     "id": "jidan-wandou-galifan",
+     "name": "鸡蛋豌豆咖喱饭",
+     "cos": 0.9085
+    },
+    {
+     "id": "yenai-yu-galifan",
+     "name": "椰奶鱼咖喱饭",
+     "cos": 0.9024
+    },
+    {
+     "id": "yishi-mifan-pilaf-wikibooks",
+     "name": "意式香草红酒饭（Italian Rice Pilaf）",
+     "cos": 0.8983
+    }
+   ]
+  },
+  {
+   "id": "yinian-doufu-menfan",
+   "name": "香菇豆腐焖饭",
+   "src": "library",
+   "top3": [
+    {
+     "id": "baicai-doufu-menfan",
+     "name": "白菜豆腐焖饭",
+     "cos": 0.9403
+    },
+    {
+     "id": "xiaren-xiancai-menfan",
+     "name": "虾仁鲜蔬焖饭",
+     "cos": 0.9168
+    },
+    {
+     "id": "xiangchang-tudou-menfan",
+     "name": "香肠土豆焖饭",
+     "cos": 0.9142
+    }
+   ]
+  },
+  {
+   "id": "yishi-mifan-pilaf-wikibooks",
+   "name": "意式香草红酒饭（Italian Rice Pilaf）",
+   "src": "library",
+   "top3": [
+    {
+     "id": "huifan-jichu-wikibooks",
+     "name": "基础意式烩饭（Risotto）",
+     "cos": 0.9367
+    },
+    {
+     "id": "yindu-huangyou-biandoufan",
+     "name": "印度黄油洋葱扁豆饭",
+     "cos": 0.9197
+    },
+    {
+     "id": "yishi-xiangchang-baicai-fan",
+     "name": "意式香肠卷心菜饭",
+     "cos": 0.9192
+    }
+   ]
+  },
+  {
+   "id": "yishi-xiangchang-baicai-fan",
+   "name": "意式香肠卷心菜饭",
+   "src": "library",
+   "top3": [
+    {
+     "id": "deshi-zhuyou-baicaifan",
+     "name": "德式猪油卷心菜饭",
+     "cos": 0.9314
+    },
+    {
+     "id": "yishi-mifan-pilaf-wikibooks",
+     "name": "意式香草红酒饭（Italian Rice Pilaf）",
+     "cos": 0.9192
+    },
+    {
+     "id": "xiangchang-tudou-menfan",
+     "name": "香肠土豆焖饭",
+     "cos": 0.9158
+    }
+   ]
+  },
+  {
+   "id": "yoruba-zongyou-mifan",
+   "name": "约鲁巴棕榈油米饭（Iresi Eyin）",
+   "src": "library",
+   "top3": [
+    {
+     "id": "niriliya-zonglv-yufan",
+     "name": "尼日利亚棕榈鱼焖饭（Banga Rice）",
+     "cos": 0.9238
+    },
+    {
+     "id": "aiji-fanqie-yufan",
+     "name": "埃及番茄鱼焖饭（Sayadeya）",
+     "cos": 0.9193
+    },
+    {
+     "id": "jollof-tchari-wikibooks",
+     "name": "西非 Jollof 番茄焖饭（Tchari）",
+     "cos": 0.9054
+    }
+   ]
+  },
+  {
+   "id": "zanbiya-dou-menfan",
+   "name": "赞比亚番茄豆焖饭",
+   "src": "library",
+   "top3": [
+    {
+     "id": "benachin-wikibooks",
+     "name": "冈比亚一锅肉菜饭（Benachin）",
+     "cos": 0.9283
+    },
+    {
+     "id": "fanqie-zhi-zhuafan",
+     "name": "番茄汁抓饭",
+     "cos": 0.9273
+    },
+    {
+     "id": "zhade-xiangliao-fanqiefan",
+     "name": "乍得香料番茄饭（Diri Na Njar）",
+     "cos": 0.9268
+    }
+   ]
+  },
+  {
+   "id": "zhade-xiangliao-fanqiefan",
+   "name": "乍得香料番茄饭（Diri Na Njar）",
+   "src": "library",
+   "top3": [
+    {
+     "id": "jollof-tchari-wikibooks",
+     "name": "西非 Jollof 番茄焖饭（Tchari）",
+     "cos": 0.9443
+    },
+    {
+     "id": "zanbiya-dou-menfan",
+     "name": "赞比亚番茄豆焖饭",
+     "cos": 0.9268
+    },
+    {
+     "id": "fanqie-zhi-zhuafan",
+     "name": "番茄汁抓饭",
+     "cos": 0.9256
+    }
+   ]
+  },
+  {
+   "id": "zhongdong-biandou-fan",
+   "name": "中东扁豆饭（Mejadra）",
+   "src": "library",
+   "top3": [
+    {
+     "id": "yindu-huangyou-biandoufan",
+     "name": "印度黄油洋葱扁豆饭",
+     "cos": 0.9377
+    },
+    {
+     "id": "aiji-mifan-biandou-yiguo",
+     "name": "埃及米饭扁豆一锅（Koshari 简化）",
+     "cos": 0.9235
+    },
+    {
+     "id": "zhade-xiangliao-fanqiefan",
+     "name": "乍得香料番茄饭（Diri Na Njar）",
+     "cos": 0.9132
+    }
+   ]
+  },
+  {
+   "id": "zhou-congee-wikibooks",
+   "name": "中式白粥（Congee）",
+   "src": "library",
+   "top3": [
+    {
+     "id": "pidan-shourou-zhou",
+     "name": "皮蛋瘦肉粥",
+     "cos": 0.9259
+    },
+    {
+     "id": "feilvbin-keke-nuomizhou",
+     "name": "菲律宾可可糯米粥（Champorado）",
+     "cos": 0.9116
+    },
+    {
+     "id": "feilvbin-cu-jiangyou-menji",
+     "name": "菲律宾醋酱油焖鸡（Adobo）配饭",
+     "cos": 0.9024
+    }
+   ]
+  },
+  {
+   "id": "zhupaigaifan",
+   "name": "猪排盖饭（家常简化）",
+   "src": "library",
+   "top3": [
+    {
+     "id": "luroufan",
+     "name": "台式卤肉饭（一锅浇饭）",
+     "cos": 0.9305
+    },
+    {
+     "id": "niudon-gaifan",
+     "name": "日式牛丼盖饭",
+     "cos": 0.9172
+    },
+    {
+     "id": "pidan-shourou-zhou",
+     "name": "皮蛋瘦肉粥",
+     "cos": 0.9044
+    }
+   ]
+  },
+  {
+   "id": "dy-万能芋泥",
+   "name": "万能芋泥",
+   "src": "douyin-draft",
+   "top3": [
+    {
+     "id": "dy-紫薯燕麦蛋挞",
+     "name": "紫薯燕麦蛋挞",
+     "cos": 0.9248
+    },
+    {
+     "id": "dy-萝卜牛肉丸",
+     "name": "萝卜牛肉丸",
+     "cos": 0.8706
+    },
+    {
+     "id": "feilvbin-keke-nuomizhou",
+     "name": "菲律宾可可糯米粥（Champorado）",
+     "cos": 0.8671
+    }
+   ]
+  },
+  {
+   "id": "dy-紫薯燕麦蛋挞",
+   "name": "紫薯燕麦蛋挞",
+   "src": "douyin-draft",
+   "top3": [
+    {
+     "id": "dy-万能芋泥",
+     "name": "万能芋泥",
+     "cos": 0.9248
+    },
+    {
+     "id": "fanqie-jidan-gaifan",
+     "name": "番茄鸡蛋盖饭",
+     "cos": 0.8646
+    },
+    {
+     "id": "pidan-shourou-zhou",
+     "name": "皮蛋瘦肉粥",
+     "cos": 0.8626
+    }
+   ]
+  },
+  {
+   "id": "dy-萝卜牛肉丸",
+   "name": "萝卜牛肉丸",
+   "src": "douyin-draft",
+   "top3": [
+    {
+     "id": "niurou-mifan-tang",
+     "name": "牛肉米汤",
+     "cos": 0.8878
+    },
+    {
+     "id": "xiaren-xiancai-menfan",
+     "name": "虾仁鲜蔬焖饭",
+     "cos": 0.8769
+    },
+    {
+     "id": "fanqie-niunan-menfan",
+     "name": "番茄牛腩焖饭",
+     "cos": 0.8738
+    }
+   ]
+  }
+ ]
+}

@@ -6,12 +6,17 @@ import argparse
 import json
 import re
 import sys
+from array import array
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 CARDS = ROOT / "cards"
 INDEX = ROOT / "index.json"
 SCHEMA = ROOT / "schema.json"
+EG2 = ROOT / "eg2"
+TOP3_PATH = EG2 / "top3-neighbors.json"
+META_PATH = EG2 / "vectors-meta.json"
+VECS_PATH = EG2 / "vectors-sts-768.f32"
 
 ID_RE = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
 FORMS = ["菜饭", "焖饭", "汤泡饭", "咖喱一锅", "手抓饭", "煲类一锅", "其他一锅"]
@@ -257,6 +262,116 @@ def cmd_new(args: argparse.Namespace) -> None:
     print("请编辑步骤/份量/来源后执行：python3 cli.py validate")
 
 
+def _load_json_optional(path: Path) -> dict | None:
+    if not path.exists():
+        return None
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+        return data if isinstance(data, dict) else None
+    except (OSError, json.JSONDecodeError):
+        return None
+
+
+def _recompute_top3_from_vectors(target_id: str, meta: dict) -> list[tuple[str, str]]:
+    if not VECS_PATH.exists():
+        return []
+    cards = meta.get("cards") or []
+    meta_by_id = {c.get("id"): c for c in cards if isinstance(c, dict) and c.get("id")}
+    target = meta_by_id.get(target_id)
+    if not target:
+        return []
+    dim = int(meta.get("dim") or 768)
+    target_row = target.get("row")
+    if not isinstance(target_row, int) or dim <= 0:
+        return []
+    try:
+        raw = VECS_PATH.read_bytes()
+    except OSError:
+        return []
+    arr = array("f")
+    arr.frombytes(raw)
+    if sys.byteorder != "little":
+        arr.byteswap()
+    if len(arr) < (target_row + 1) * dim:
+        return []
+    t_off = target_row * dim
+    t_vec = arr[t_off : t_off + dim]
+    scored: list[tuple[float, str, str]] = []
+    for c in cards:
+        if not isinstance(c, dict):
+            continue
+        cid = c.get("id")
+        if not cid or cid == target_id or not c.get("in_browse_index"):
+            continue
+        row = c.get("row")
+        if not isinstance(row, int) or len(arr) < (row + 1) * dim:
+            continue
+        r_off = row * dim
+        dot = sum(a * b for a, b in zip(t_vec, arr[r_off : r_off + dim]))
+        scored.append((dot, cid, c.get("name") or cid))
+    scored.sort(key=lambda item: item[0], reverse=True)
+    return [(cid, name) for _, cid, name in scored[:3]]
+
+
+def cmd_similar(args: argparse.Namespace) -> None:
+    target_id = args.id
+    top3_data = _load_json_optional(TOP3_PATH)
+    meta_data = _load_json_optional(META_PATH)
+    if top3_data is None and meta_data is None:
+        print("缺少向量数据文件（eg2/top3-neighbors.json 与 eg2/vectors-meta.json 均不可读）。")
+        return
+
+    top3_by_id: dict[str, list[dict]] = {}
+    if top3_data:
+        for item in top3_data.get("items") or []:
+            if isinstance(item, dict) and item.get("id") and isinstance(item.get("top3"), list):
+                top3_by_id[item["id"]] = item["top3"]
+
+    meta_by_id: dict[str, dict] = {}
+    if meta_data:
+        for c in meta_data.get("cards") or []:
+            if isinstance(c, dict) and c.get("id"):
+                meta_by_id[c["id"]] = c
+
+    if target_id not in top3_by_id and target_id not in meta_by_id:
+        print("这张卡还没有向量，需要重跑向量生成")
+        return
+
+    if meta_data is not None:
+        def is_lib(cid: str) -> bool:
+            return bool(meta_by_id.get(cid, {}).get("in_browse_index"))
+    else:
+        index_ids = {r.get("id") for r in (load_index().get("cards") or []) if isinstance(r, dict) and r.get("id")}
+        def is_lib(cid: str) -> bool:
+            return cid in index_ids
+
+    results: list[tuple[str, str]] = []
+    seen = {target_id}
+    for n in top3_by_id.get(target_id, []):
+        if not isinstance(n, dict):
+            continue
+        nid = n.get("id")
+        if not nid or nid in seen or not is_lib(nid):
+            continue
+        seen.add(nid)
+        results.append((nid, n.get("name") or nid))
+        if len(results) >= 3:
+            break
+
+    if len(results) < 3 and meta_data is not None:
+        recomputed = _recompute_top3_from_vectors(target_id, meta_data)
+        if recomputed:
+            results = recomputed
+
+    if results:
+        print(f"相近库内老卡（{target_id}）：")
+        for i, (cid, name) in enumerate(results, 1):
+            print(f"  {i}. {name} ({cid})")
+    else:
+        print(f"暂无可展示的相近库内老卡（{target_id}）")
+    print("只提示，不拦截、不合并")
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description="一锅出菜谱库 CLI")
     sub = parser.add_subparsers(dest="cmd", required=True)
@@ -279,6 +394,10 @@ def main() -> None:
 
     p_re = sub.add_parser("reindex", help="按 cards/*.json 重建 index.json")
     p_re.set_defaults(func=cmd_reindex)
+
+    p_sim = sub.add_parser("similar", help="查看相近的库内老卡")
+    p_sim.add_argument("id", help="卡片 id（含向量 meta 里的草稿 id）")
+    p_sim.set_defaults(func=cmd_similar)
 
     args = parser.parse_args()
     args.func(args)
