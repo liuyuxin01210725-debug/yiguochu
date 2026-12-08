@@ -217,6 +217,7 @@
     .log ul { list-style: none; margin: 0; padding: 0; }
     .log li { padding: 9px 0; font-size: 15px; line-height: 1.4; }
     .similar { margin-top: 20px; }
+    .meaning-similar { margin: 18px 2px 8px; padding-top: 4px; }
     .similar .kicker { margin: 0 0 4px; }
     .similar-list { display: grid; }
     .similar-row {
@@ -276,6 +277,7 @@
       <div id="list"></div>
       <button type="button" class="more" id="more" hidden></button>
       <div id="folded" hidden></div>
+      <section id="meaning-similar" class="similar meaning-similar" hidden></section>
       <p id="empty" class="empty" hidden>没有这道菜。</p>
       <p id="err" class="err" hidden></p>
     </main>
@@ -303,6 +305,11 @@
     let restoreY = 0;
     let openToken = 0;
     let neighborMapPromise = null;
+    // 搜索旁路：本机 EmbeddingGemma 2 小接口（start.command 会起；挂了静默降级）
+    const SIMILAR_API = "http://127.0.0.1:8766";
+    const LITERAL_SIMILAR_THRESHOLD = 5; // 试用开关：字面命中 <5 才补；允许相近区为空
+    let similarToken = 0;
+    let similarAbort = null;
 
     function loadNeighbors() {
       if (!neighborMapPromise) {
@@ -549,10 +556,83 @@
         $filters.appendChild(b);
       });
     }
-    // 下一刀搜索旁路（EmbeddingGemma 2）规则（本刀不实现 live 搜索）：
-    // - 字面结果少于 5 张时，在下方补最多 3 张「意思相近」，去掉上半区已有 id，不显示分数。
-    // - 短词（≤3 字）若字面已有命中，去重后向量补出的结果容易偏（例：「白菜」补出中式白粥、德式猪油卷心菜饭），
-    //   因此短词只在字面 0 命中时补，或要求补出的卡含该食材/同义词。
+    // EmbeddingGemma 2 搜索旁路（live）：
+    // - 字面结果少于 LITERAL_SIMILAR_THRESHOLD 时，向本机 /similar 补最多 3 张「意思相近」；
+    //   去掉上半区已有 id，不显示分数；接口挂了不报红、不挡原搜索；相近区可空。
+    // - 短词（去空白后 ≤3 字）若字面已有命中则不补（避免「白菜」补出白粥/卷心菜饭）；
+    //   短词仅字面 0 命中时才请求。
+    function clearMeaningSimilar() {
+      const box = document.getElementById("meaning-similar");
+      if (!box) return;
+      box.hidden = true;
+      box.innerHTML = "";
+    }
+    function paintMeaningSimilar(items) {
+      const box = document.getElementById("meaning-similar");
+      if (!box) return;
+      if (!items || !items.length) {
+        clearMeaningSimilar();
+        return;
+      }
+      box.innerHTML = `<h3 class="kicker">意思相近</h3><div class="similar-list">${items
+        .map((item) => `<button type="button" class="similar-row" data-mean-id="${escapeHtml(item.id)}">${escapeHtml(item.name)}</button>`)
+        .join("")}</div>`;
+      box.hidden = false;
+      box.querySelectorAll("[data-mean-id]").forEach((btn) => {
+        btn.addEventListener("click", () => openCard(btn.dataset.meanId, true));
+      });
+      $empty.hidden = true;
+    }
+    function shouldFetchSimilar(q, literalCount) {
+      const trimmed = String(q || "").trim();
+      if (!trimmed) return false;
+      if (literalCount >= LITERAL_SIMILAR_THRESHOLD) return false;
+      const compact = trimmed.replace(/\s+/g, "");
+      if (compact.length <= 3 && literalCount > 0) return false;
+      return true;
+    }
+    function requestMeaningSimilar(q, excludeIds, token) {
+      if (similarAbort) {
+        try { similarAbort.abort(); } catch { /* ignore */ }
+      }
+      const ctrl = new AbortController();
+      similarAbort = ctrl;
+      const exclude = Array.from(excludeIds).join(",");
+      const url = `${SIMILAR_API}/similar?q=${encodeURIComponent(q)}&exclude=${encodeURIComponent(exclude)}&k=3`;
+      // 冷启动含模型加载，给足时间；失败/超时一律静默
+      const timer = setTimeout(() => ctrl.abort(), 90000);
+      fetch(url, { signal: ctrl.signal, cache: "no-store" })
+        .then((res) => (res.ok ? res.json() : null))
+        .then((data) => {
+          if (token !== similarToken) return;
+          if (!data || !data.ok || !Array.isArray(data.items)) {
+            clearMeaningSimilar();
+            if (!$list.children.length && !$pins.children.length) $empty.hidden = false;
+            return;
+          }
+          const byId = new Map(cards.map((c) => [c.id, c]));
+          const picked = [];
+          const seen = new Set(excludeIds);
+          for (const item of data.items) {
+            if (!item || !item.id || seen.has(item.id)) continue;
+            const lib = byId.get(item.id);
+            if (!lib) continue;
+            if (activeForm !== "全部" && lib.form !== activeForm) continue;
+            seen.add(item.id);
+            picked.push({ id: item.id, name: lib.name || item.name || item.id });
+            if (picked.length >= 3) break;
+          }
+          paintMeaningSimilar(picked);
+          if (!picked.length && !$list.children.length && !$pins.children.length) $empty.hidden = false;
+        })
+        .catch(() => {
+          if (token === similarToken) {
+            clearMeaningSimilar();
+            if (!$list.children.length && !$pins.children.length) $empty.hidden = false;
+          }
+        })
+        .finally(() => clearTimeout(timer));
+    }
     function renderList() {
       $err.hidden = true;
       const byId = new Map(cards.map((c) => [c.id, c]));
@@ -588,6 +668,26 @@
       }
       $empty.textContent = EMPTY;
       paintWeek();
+
+      // live 相近旁路：字面先出；条件满足再异步补「意思相近」
+      const literalCount = shownPins.length + hits.length;
+      const qNow = query.trim();
+      const token = ++similarToken;
+      clearMeaningSimilar();
+      if (!shouldFetchSimilar(qNow, literalCount)) {
+        if (similarAbort) {
+          try { similarAbort.abort(); } catch { /* ignore */ }
+          similarAbort = null;
+        }
+        return;
+      }
+      const exclude = new Set([
+        ...shownPins.map((c) => c.id),
+        ...hits.map((c) => c.id),
+      ]);
+      // 字面为空时先藏「没有这道菜」，等相近结果；若最终仍空再由 clear/失败路径恢复
+      if (literalCount === 0) $empty.hidden = true;
+      requestMeaningSimilar(qNow, exclude, token);
     }
     function showError(msg) {
       $err.hidden = false;

@@ -31,6 +31,7 @@ stop_port() {
 }
 stop_port "$PORT"
 stop_port 8765
+stop_port 8766
 
 LAN_IP=""
 if command -v ipconfig >/dev/null 2>&1; then
@@ -45,6 +46,21 @@ fi
 
 nohup python3 -m http.server "$PORT" --bind 0.0.0.0 --directory "$LIB" > static.log 2>&1 &
 STATIC_PID=$!
+
+# EmbeddingGemma 2「意思相近」小接口（127.0.0.1:8766）。浏览搜索字面命中少时由 browse.html 来打。
+# 用探针目录的 venv；没有就跳过，搜索照常、只是没有相近旁路。空闲约 10 分钟无请求会自己退出。
+SIMILAR_PORT=8766
+SIMILAR_PID=""
+PROBE_VENV="$HOME/probe-embeddinggemma2/.venv/bin/python"
+SIMILAR_PY="$LIB/eg2/similar_server.py"
+if [ -x "$PROBE_VENV" ] && [ -f "$SIMILAR_PY" ] && [ -f "$LIB/eg2/vectors-doc-768.f32" ]; then
+  EG2_SIMILAR_PORT="$SIMILAR_PORT" EG2_IDLE_EXIT_SEC=600 \
+    nohup "$PROBE_VENV" "$SIMILAR_PY" > similar.log 2>&1 &
+  SIMILAR_PID=$!
+else
+  echo "（跳过意思相近接口：缺 probe venv 或 eg2/vectors-doc-768.f32）"
+fi
+
 
 if command -v curl >/dev/null 2>&1; then
   for _ in 1 2 3 4 5 6 7 8 9 10; do
@@ -72,6 +88,10 @@ else
   echo "⚠ 没读到局域网 IP。到 Mac「系统设置 → 网络」看 Wi-Fi 地址，再打开 http://<那个IP>:${PORT}/browse.html"
 fi
 echo "旧推荐页不再由此脚本打开，也不监听 8765。"
-echo "停止: lsof -ti :${PORT} | xargs kill -9"
+if [ -n "$SIMILAR_PID" ]; then
+  echo "🔎 意思相近接口: http://127.0.0.1:${SIMILAR_PORT}/similar （PID ${SIMILAR_PID}，空闲约 10 分钟退出）"
+  echo "   日志: similar.log · 仅本机；手机局域网未接此接口"
+fi
+echo "停止: lsof -ti :${PORT} | xargs kill -9; lsof -ti :8766 | xargs kill -9"
 echo "日志: static.log · PID ${STATIC_PID}"
 echo "Terminal 可以关掉，网页会继续在后台跑。"
